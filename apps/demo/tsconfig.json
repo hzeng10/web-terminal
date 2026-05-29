@@ -1,0 +1,11 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "types": ["vite/client"],
+    "paths": {
+      "web-terminal-core": ["../../packages/core/src/index.ts"],
+      "web-terminal-react": ["../../packages/react/src/index.ts"]
+    }
+  },
+  "include": ["src"]
+}

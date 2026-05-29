@@ -1,0 +1,134 @@
+/* web-terminal-react/styles.css
+   Import this (plus @xterm/xterm/css/xterm.css) in your app entry point. */
+
+.wt-pane {
+  display: flex;
+  flex-direction: column;
+  background: #1e1e1e;
+  border-top: 1px solid #374151;
+  user-select: none;
+}
+
+.wt-drag-handle {
+  flex: none;
+  height: 4px;
+  background: #374151;
+  cursor: row-resize;
+  transition: background-color 150ms;
+}
+.wt-drag-handle:hover {
+  background: #3b82f6;
+}
+
+.wt-tabbar {
+  flex: none;
+  display: flex;
+  align-items: center;
+  background: #252526;
+  border-bottom: 1px solid #374151;
+  overflow-x: auto;
+  min-height: 0;
+}
+
+.wt-tabbar-label {
+  padding: 4px 12px;
+  font-size: 11px;
+  color: #9ca3af;
+  font-weight: 500;
+  white-space: nowrap;
+  font-family: inherit;
+}
+
+.wt-tabs {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  overflow-x: auto;
+}
+
+.wt-tab {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 12px;
+  font-size: 11px;
+  font-family: inherit;
+  white-space: nowrap;
+  border: none;
+  border-right: 1px solid #374151;
+  background: none;
+  color: #9ca3af;
+  cursor: pointer;
+  transition: background-color 150ms, color 150ms;
+}
+.wt-tab:hover {
+  background: #2d2d2d;
+  color: #e5e7eb;
+}
+.wt-tab.wt-tab-active {
+  background: #1e1e1e;
+  color: #f3f4f6;
+}
+
+.wt-tab-close {
+  opacity: 0.5;
+  line-height: 1;
+  cursor: pointer;
+}
+.wt-tab-close:hover {
+  opacity: 1;
+}
+
+.wt-tab-add {
+  padding: 4px 8px;
+  font-size: 14px;
+  font-family: inherit;
+  border: none;
+  background: none;
+  color: #9ca3af;
+  cursor: pointer;
+  transition: background-color 150ms, color 150ms;
+  line-height: 1;
+}
+.wt-tab-add:hover {
+  background: #2d2d2d;
+  color: #e5e7eb;
+}
+
+.wt-tabbar-actions {
+  display: flex;
+  align-items: center;
+  flex: none;
+  margin-left: auto;
+}
+
+.wt-action-btn {
+  padding: 4px 8px;
+  font-size: 11px;
+  font-family: inherit;
+  border: none;
+  background: none;
+  color: #9ca3af;
+  cursor: pointer;
+  transition: background-color 150ms, color 150ms;
+}
+.wt-action-btn:hover {
+  background: #2d2d2d;
+  color: #e5e7eb;
+}
+
+.wt-sessions {
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.wt-empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  font-size: 11px;
+  color: #6b7280;
+  font-family: inherit;
+}

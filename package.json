@@ -1,0 +1,19 @@
+{
+  "name": "web-terminal-monorepo",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "concurrently -k -n server,demo -c yellow,cyan \"tsx packages/server/src/cli.ts\" \"npm run dev --workspace=apps/demo\"",
+    "build": "npm run build --workspace=packages/core && npm run build --workspace=packages/react && npm run build --workspace=packages/server && npm run build --workspace=apps/demo",
+    "typecheck": "tsc --noEmit -p packages/core/tsconfig.json && tsc --noEmit -p packages/react/tsconfig.json && tsc --noEmit -p apps/demo/tsconfig.json"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "tsx": "^4.22.3",
+    "typescript": "^5.8.0"
+  }
+}
